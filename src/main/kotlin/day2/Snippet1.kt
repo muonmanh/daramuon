@@ -15,6 +15,6 @@ fun findUserById(id: Int): String? {
 }
 
 fun main() {
-    val userName = findUserById(99)
-    println(userName.uppercase()) // 💥 CRASH: userName is null
+    val userName = findUserById(1)
+    println(userName?.uppercase()?:"User not found")
 }
