@@ -15,13 +15,13 @@ dependencies {
 }
 
 kotlin {
-    jvmToolchain(17)
+    //jvmToolchain(17)
 }
 
 // Allow each file with a main() to be run individually via IntelliJ
 // Right-click any .kt file → Run 'FileNameKt'
 tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
     kotlinOptions {
-        jvmTarget = "17"
+        jvmTarget = "21"
     }
 }
