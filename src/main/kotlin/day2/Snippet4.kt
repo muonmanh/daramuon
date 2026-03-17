@@ -11,7 +11,7 @@ package day2
 
 fun getFirstAdmin(users: List<String?>): String {
     val first = users.firstOrNull { it?.startsWith("admin_") == true }
-    return first.uppercase() // 💥 CRASH: first is String? not String
+    return first?.uppercase()?: "No admin found"
 }
 
 fun main() {
